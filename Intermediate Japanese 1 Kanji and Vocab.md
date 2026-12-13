@@ -172,51 +172,63 @@
 
 ## Vocab
 
-| Word | Reading | Meaning | Tag |
+| Word | Reading | Meaning | Tags |
 | --- | --- | --- | --- |
 | 暑い | あつい | hot (in reference to weather), warm | single |
 | 忙しい | いそがしい | busy (people, days) | single |
 | 駅 | えき | station | single |
 | 喜び | よろこび | joy, pleasure, rejoicing | single |
+| 大喜び | おおよろこび | great joy, delight | marugoto |
+| 喜ぶ | よろこぶ | to be glad, to be pleased | marugoto |
 | 願い | ねがい | desire, wish, request | single |
 | 回復 | かいふく | recovery (from illness), rehabilitation | B |
-| 勝つ | かつ | to win | single |
+| 勝つ | かつ | to win | single marugoto |
 | 感覚 | かんかく | sense, sensation | B |
 | 感謝 | かんしゃ | thanks, gratitude | B |
 | 感心 | かんしん | admiration | B |
-| 感動 | かんどう | being deeply moved, excitement | B |
+| 感動 | かんどう | being deeply moved, excitement | B marugoto |
+| 感じる | かんじる | to feel, to sense | marugoto |
 | 事件 | じけん | event, affair, incident | B |
+| 件名 | けんめい | subject (of an email) | marugoto |
 | 試合 | しあい | match, game, competition | B |
 | 具合 | ぐあい | condition, state, health | B |
 | 割合 | わりあい | rate, ratio, percentage | B |
-| 知合い | しりあい | acquaintance | B |
+| 知り合い | しりあい | acquaintance | B marugoto |
 | 合図 | あいず | sign, signal | B |
 | 組合 | くみあい | association, union | B |
+| 合う | あう | to fit, to suit, to match | marugoto |
+| 口に合う | くちにあう | to suit one's taste | marugoto |
+| 知り合う | しりあう | to get to know, to become acquainted | marugoto |
+| 話し合う | はなしあう | to discuss, to talk together | marugoto |
 | 週末 | しゅうまつ | weekend | picked |
 | 主張 | しゅちょう | claim, insistence, assertion | B |
 | 選ぶ | えらぶ | to choose; to select | single |
 | 選考 | せんこう | selection, screening | B |
 | 村 | むら | village | single |
 | 文化 | ぶんか | culture | B |
-| 負ける | まける | to lose (a game) (v.i.), to be defeated | single |
+| 負ける | まける | to lose (a game) (v.i.), to be defeated | single marugoto |
 | 迎える | むかえる | to welcome; to meet; to greet | single |
-| 優勝 | ゆうしょう | overall victory, championship | A |
-| 弱い | よわい | weak | single |
+| 優勝 | ゆうしょう | overall victory, championship | A marugoto |
+| 弱い | よわい | weak | single marugoto |
 | 若い | わかい | young | single |
 | 会場 | かいじょう | venue, meeting place | B |
 | 工場 | こうじょう | factory | B |
 | 入場 | にゅうじょう | entrance, admission, entering | B |
-| 選手 | せんしゅ | player selected for a team (usually athletic) | A |
+| 試合場 | しあいじょう | match venue, stadium | marugoto |
+| 選手 | せんしゅ | player selected for a team (usually athletic) | A marugoto |
 | 運転手 | うんてんしゅ | driver (by occupation) | B |
 | 手術 | しゅじゅつ | surgical operation | B |
 | 手段 | しゅだん | means, way, measure | B |
 | 歌手 | かしゅ | singer | B |
+| 手紙 | てがみ | letter | marugoto |
 | 反対 | はんたい | oppose, opposition, resistance | B |
-| 危ない | あぶない | dangerous, critical | single |
+| 対 | たい | versus (e.g. 3対1) | marugoto |
+| 危ない | あぶない | dangerous, critical | single marugoto |
 | 石 | いし | stone | single |
 | 乗客 | じょうきゃく | passenger | B |
-| 決める | きめる | to decide (v.t.) | single |
-| 給料 | きゅうりょう | salary, wages | B |
+| お客様 | おきゃくさま | guest, customer (polite) | marugoto |
+| 決める | きめる | to decide (v.t.) | single marugoto |
+| 給料 | きゅうりょう | salary, wages | B marugoto |
 | 供給 | きょうきゅう | supply, provision | B |
 | 公務員 | こうむいん | government worker, public servant | B |
 | 公正 | こうせい | justice, fairness, impartiality | B |
@@ -226,57 +238,66 @@
 | 外交 | がいこう | diplomacy | B |
 | 交換 | こうかん | exchange, swap | B |
 | 交際 | こうさい | friendship, association, acquaintance | B |
-| 静か | しずか | quiet, calm | single |
+| 静か | しずか | quiet, calm | single marugoto |
 | 全然 | ぜんぜん | not at all; wholly, entirely | B |
 | 当然 | とうぜん | obvious; natural | B |
-| 駐車場 | ちゅうしゃじょう | parking lot | A |
+| 駐車場 | ちゅうしゃじょう | parking lot | A marugoto |
 | 駐車 | ちゅうしゃ | parking (e.g., car) | B |
 | 勤める | つとめる | to work (for) | single |
 | 遠い | とおい | far (away), distant | single |
-| 庭 | にわ | garden | single |
-| 家庭 | かてい | home, household | picked |
+| 庭 | にわ | garden | single marugoto |
+| 家庭 | かてい | home, household | picked marugoto |
 | 郵便局 | ゆうびんきょく | post office | B |
-| 不便 | ふべん | inconvenience | B |
+| 不便 | ふべん | inconvenience | B marugoto |
 | 郵便 | ゆうびん | mail, postal service | B |
+| 便 | びん | flight (e.g. 123便) | marugoto |
 | 便利 | べんり | convenient, handy | C |
 | 有利 | ゆうり | advantageous, better | B |
 | 利口 | りこう | clever, shrewd, bright | B |
 | 不利 | ふり | disadvantage, drawback | B |
 | 野菜 | やさい | vegetable | B |
-| 待つ | まつ | to wait | single |
-| 招待 | しょうたいする | invitation | C |
-| 自然 | しぜん | nature, spontaneous | A |
+| 待つ | まつ | to wait | single marugoto |
+| 招待 | しょうたいする | invitation | C marugoto |
+| 自然 | しぜん | nature, spontaneous | A marugoto |
 | 自転車 | じてんしゃ | bicycle | B |
 | 自動車 | じどうしゃ | automobile | B |
-| 家賃 | やちん | rent | C |
+| 自分 | じぶん | oneself | marugoto |
+| 家賃 | やちん | rent | C marugoto |
 | 大家 | おおや | landlord | B |
+| 家事 | かじ | housework | marugoto |
 | 交番 | こうばん | police box | A |
 | 一番 | いちばん | best (most), first, number one | B |
 | 番組 | ばんぐみ | broadcast program | B |
-| 米 | こめ | uncooked rice | single |
-| 軽い | かるい | light, non-serious, minor | single |
+| 番目 | ばんめ | -th (ordinal, e.g. 2番目) | marugoto |
+| 米 | こめ | uncooked rice | single marugoto |
+| 軽い | かるい | light, non-serious, minor | single marugoto |
 | 果物 | くだもの | fruit | picked |
-| 健康 | けんこう | health(y) | C |
-| 材料 | ざいりょう | ingredients, material | B |
-| 信頼 | しんらい | reliance, trust, confidence | B |
+| 健康 | けんこう | health(y) | C marugoto |
+| 材料 | ざいりょう | ingredients, material | B marugoto |
+| 信頼 | しんらい | reliance, trust, confidence | B marugoto |
 | 強調 | きょうちょう | emphasis, stress, stressed point | B |
+| 調べる | しらべる | to look up, to investigate | marugoto |
 | 妻 | つま | wife (humble) | single |
 | 安定 | あんてい | stability, equilibrium | B |
 | 仮定 | かてい | assumption, supposition, hypothesis | B |
+| 定食 | ていしょく | set meal | marugoto |
 | 苦い | にがい | bitter | single |
-| 量 | りょう | quantity, amount | single |
+| 苦手 | にがて | poor at, weak in, dislike | marugoto |
+| 量 | りょう | quantity, amount | single marugoto |
 | 平和 | へいわ | peace | B |
+| 和食 | わしょく | Japanese food | marugoto |
 | お菓子 | おかし | confections, sweets, snack | single |
-| 調子 | ちょうし | condition, state, tune, tone | C |
+| 調子 | ちょうし | condition, state, tune, tone | C marugoto |
 | 帽子 | ぼうし | hat; cap | B |
 | 電子 | でんし | electron; electronic | B |
-| 朝食 | ちょうしょく | breakfast | picked |
-| 昼食 | ちゅうしょく | lunch (same as 昼ご飯 (ひるごはん)) | B |
-| 焼き魚 | やきざかな | grilled fish | picked |
-| 受け取る | うけとる | to receive, to get, to accept | B |
+| 朝食 | ちょうしょく | breakfast | picked marugoto |
+| 昼食 | ちゅうしょく | lunch (same as 昼ご飯 (ひるごはん)) | B marugoto |
+| 焼き魚 | やきざかな | grilled fish | picked marugoto |
+| 受け取る | うけとる | to receive, to get, to accept | B marugoto |
+| 受ける | うける | to receive, to take (a test, class) | marugoto |
 | 形 | かたち | shape, form | single |
 | 形式 | けいしき | form, format | picked |
-| 機会 | きかい | chance, opportunity | B |
+| 機会 | きかい | chance, opportunity | B marugoto |
 | 機嫌 | きげん | humor, temper, mood | B |
 | 機構 | きこう | mechanism, organization | B |
 | 有機 | ゆうき | organic | B |
@@ -285,92 +306,113 @@
 | 時計 | とけい | a watch; a clock | B |
 | 会計 | かいけい | account, finance | B |
 | 参考 | さんこう | reference, consultation | B |
-| 参加 | さんか | participation | C |
+| 参加 | さんか | participation | C marugoto |
 | 加味 | かみ | seasoning, flavoring | B |
 | 増加 | ぞうか | increase, addition | B |
-| 初級 | しょきゅう | elementary level | C |
+| 初めて | はじめて | for the first time | marugoto |
+| 初級 | しょきゅう | elementary level | C marugoto |
 | 成人 | せいじん | adult | B |
 | 成長 | せいちょう | growth | B |
 | 構成 | こうせい | organization, composition | B |
 | 成年 | せいねん | majority, adult age | B |
-| 成績 | せいせき | grade (i.e., on a test), academic record | C |
-| 文法 | ぶんぽう | grammar | B |
+| 成績 | せいせき | grade (i.e., on a test), academic record | C marugoto |
+| 文法 | ぶんぽう | grammar | B marugoto |
 | 法律 | ほうりつ | law | B |
 | 作法 | さほう | manners, etiquette, propriety | B |
-| 方法 | ほうほう | method, means, technique | B |
+| 方法 | ほうほう | method, means, technique | B marugoto |
 | 難しい | むずかしい | difficult | single |
-| 計画 | けいかくする | plan, project, schedule | A |
-| 交通 | こうつう | traffic, transportation | A |
-| 通勤 | つうきん | commuting to work | A |
+| 計画 | けいかくする | plan, project, schedule | A marugoto |
+| 企画 | きかく | planning, project | marugoto |
+| 交通 | こうつう | traffic, transportation | A marugoto |
+| 通勤 | つうきん | commuting to work | A marugoto |
 | 通信 | つうしん | correspondence, communications | A |
 | 普通 | ふつう | common; usual | B |
 | 通過 | つうか | passage through, passing | B |
 | 通行 | つうこう | passage, passing | B |
-| 通訳 | つうやく | interpretation; interpreter | B |
+| 通訳 | つうやく | interpretation; interpreter | B marugoto |
 | 不通 | ふつう | blockade, interruption, stoppage | B |
+| 通う | かよう | to commute, to attend regularly | marugoto |
+| 通じる | つうじる | to be understood, to get through | marugoto |
 | 祖母 | そぼ | grandmother | B |
-| 学ぶ | まなぶ | to learn; to study | single |
-| 途中 | とちゅう | on the way, midway | B |
+| 母語 | ぼご | mother tongue | marugoto |
+| 学ぶ | まなぶ | to learn; to study | single marugoto |
+| 小学生 | しょうがくせい | elementary school student | marugoto |
+| 小学校 | しょうがっこう | elementary school | marugoto |
+| 途中 | とちゅう | on the way, midway | B marugoto |
 | 集中 | しゅうちゅう | concentration, focusing the mind | B |
 | 夢中 | むちゅう | crush, crazy, be hooked on | B |
 | 中古 | ちゅうこ | used, second-hand | B |
 | 中止 | ちゅうし | suspension, stoppage, discontinuance | B |
 | 中心 | ちゅうしん | center, core | B |
 | 熱中 | ねっちゅう | enthusiasm, zeal, mania | B |
+| 中級 | ちゅうきゅう | intermediate level | marugoto |
+| 中 | ちゅう | during, in the middle of (e.g. 会議中) | marugoto |
 | 屋上 | おくじょう | rooftop | B |
-| 以上 | いじょう | more than; this is all | B |
+| 以上 | いじょう | more than; this is all | B marugoto |
 | 上達 | じょうたつ | improvement, advance | B |
-| 相手 | あいて | partner, opponent, other party | picked |
+| 上級 | じょうきゅう | advanced level | marugoto |
+| 上司 | じょうし | boss, superior | marugoto |
+| 相手 | あいて | partner, opponent, other party | picked marugoto |
 | 相当 | そうとう | considerably, fairly; worth ~ | B |
 | 妹 | いもうと | younger sister (humble) | single |
-| 祝う | いわう | to congratulate, to celebrate | single |
+| 祝う | いわう | to congratulate, to celebrate | single marugoto |
 | 価格 | かかく | price, value | B |
 | 高価 | こうか | high price | B |
 | 値段 | ねだん | price | B |
 | 観客 | かんきゃく | audience, spectator(s) | A |
 | 観光 | かんこう | sightseeing | B |
 | 観察 | かんさつ | observation, survey | B |
+| 価値観 | かちかん | sense of values | marugoto |
 | 銀行 | ぎんこう | bank | B |
 | 正式 | せいしき | official, formal | B |
-| 幸せ | しあわせ | happiness, blessing | single |
+| 結婚式 | けっこんしき | wedding ceremony | marugoto |
+| 幸せ | しあわせ | happiness, blessing | single marugoto |
 | 水準 | すいじゅん | level, standard | B |
-| 準備 | じゅんびする | prepare | C |
-| 紹介 | しょうかい | an introduction | C |
-| 招待状 | しょうたいじょう | invitation (card) | picked |
+| 準備 | じゅんびする | prepare | C marugoto |
+| 紹介 | しょうかい | an introduction | C marugoto |
+| 招待状 | しょうたいじょう | invitation (card) | picked marugoto |
 | 性格 | せいかく | character, personality | B |
 | 性質 | せいしつ | nature, property, disposition | B |
-| 祭り | まつり | festival | single |
+| 祭り | まつり | festival | single marugoto |
 | 森 | もり | forest | single |
-| 理由 | りゆう | reason | B |
+| 理由 | りゆう | reason | B marugoto |
 | 練習 | れんしゅう (する) | (to) practice | B |
-| 出席 | しゅっせきする | attendance | A |
+| 出席 | しゅっせきする | attendance | A marugoto |
 | 出場 | しゅつじょう | participation | A |
 | 外出 | がいしゅつ | outing, going out | B |
-| 女性 | じょせい | woman | C |
+| 出張 | しゅっちょう | business trip | picked marugoto |
+| 出る | でる | to go out, to appear, to attend | marugoto |
+| 出来事 | できごと | incident, event | marugoto |
+| 思い出す | おもいだす | to recall, to remember | marugoto |
+| 女性 | じょせい | woman | C marugoto |
 | 女子 | じょし | woman, girl | A |
 | 女優 | じょゆう | actress | A |
 | 彼女 | かのじょ | girlfriend; she | B |
 | 少女 | しょうじょ | young girl | B |
-| 男性 | だんせい | man; male | A |
+| 男性 | だんせい | man; male | A marugoto |
 | 男子 | だんし | young man | A |
 | 時代 | じだい | age, period, epoch, era | B |
 | 代金 | だいきん | price, cost | B |
 | 代表 | だいひょう | representative, delegation | B |
 | 代理 | だいり | representation, proxy, deputy | B |
 | 年代 | ねんだい | age, era, period | B |
+| 代 | だい | generation, age range (e.g. 20代) | marugoto |
 | 酒 | さけ | alcohol, sake | single |
-| 夫 | おっと | husband | single |
+| 夫 | おっと | husband | single marugoto |
 | 答える | こたえる | to answer, to reply | single |
 | 職業 | しょくぎょう | occupation, business | B |
+| 退職 | たいしょく | retirement, resignation | marugoto |
+| 職場 | しょくば | workplace | marugoto |
+| 就職 | しゅうしょく | finding employment | marugoto |
 | 心配 | しんぱいする | worry, concern | B |
 | 配達 | はいたつ | delivery, distribution | B |
 | 座る | すわる | to sit | single |
-| 相談 | そうだんする | consultation | A |
+| 相談 | そうだんする | consultation | A marugoto |
 | 機関 | きかん | engine; institution, organization | A |
 | 玄関 | げんかん | entrance (to a house or a building) | B |
 | 関心 | かんしん | concern, interest | B |
 | 関連 | かんれん | relation, connection, relevance | B |
-| 関係 | かんけい | relation(ship), connection | C |
+| 関係 | かんけい | relation(ship), connection | C marugoto |
 | 例外 | れいがい | exception | B |
 | 愛 | あい | love | single |
 | 今回 | こんかい | now, this time, lately | A |
@@ -387,16 +429,21 @@
 | 友好 | ゆうこう | friendship | B |
 | 友人 | ゆうじん | friend (formal) | B |
 | 人間 | にんげん | human being, person | B |
-| 恋愛 | れんあい | love, romance | picked |
+| 人間関係 | にんげんかんけい | human relationships | marugoto |
+| 恋愛 | れんあい | love, romance | picked marugoto |
+| 恋人 | こいびと | lover, boyfriend, girlfriend | marugoto |
 | 受付 | うけつけ | reception(ist) desk | A |
+| 付き合う | つきあう | to associate with, to go out with | marugoto |
 | 見送り | みおくり | seeing one off | B |
-| 航空 | こうくう | aviation, flying | B |
+| 航空 | こうくう | aviation, flying | B marugoto |
 | 航海 | こうかい | sail, voyage | B |
 | 番号 | ばんごう | number, series of digits | A |
 | 信号 | しんごう | traffic lights, signal, semaphore | A |
-| 小説 | しょうせつ | novel | B |
-| 助ける | たすける | to help (v.t.), to save, to rescue | single |
+| 小説 | しょうせつ | novel | B marugoto |
+| 助ける | たすける | to help (v.t.), to save, to rescue | single marugoto |
 | 続き | つづき | sequel, continuation | single |
+| 続く | つづく | to continue | marugoto |
+| 手続き | てつづき | procedure, formalities | marugoto |
 | 記号 | きごう | symbol, code | C |
 | 暗記 | あんき | memorization, learning by heart | B |
 | 記事 | きじ | article, news story | B |
@@ -406,13 +453,15 @@
 | 飛行機 | ひこうき | airplane | A |
 | 飛行場 | ひこうじょう | airport | A |
 | 飛行 | ひこう | aviation, flight | B |
+| 飛ぶ | とぶ | to fly | marugoto |
 | 変化 | へんか | change, variation, shift | A |
 | 大変 | たいへん | very; difficult, hard | B |
-| 変更 | へんこう | change, modification, alteration | C |
-| 予定 | よてい | plans, arrangement, schedule | A |
+| 変える | かえる | to change (something) | marugoto |
+| 変更 | へんこう | change, modification, alteration | C marugoto |
+| 予定 | よてい | plans, arrangement, schedule | A marugoto |
 | 予習 | よしゅう | preparation of lessons (for class) | B |
 | 予約 | よやく | reservation | B |
-| 利用 | りよう | use, utilization | A |
+| 利用 | りよう | use, utilization | A marugoto |
 | 信用 | しんよう | confidence, dependence | A |
 | 用事 | ようじ | business to take care of; tasks; errands | B |
 | 用意 | ようい | preparation | B |
@@ -424,36 +473,46 @@
 | 私用 | しよう | personal use, private business | B |
 | 歴史 | れきし | history | C |
 | 女史 | じょし | Ms. | A |
-| 忘れ物 | わすれもの | lost article, something forgotten | picked |
-| 開始 | かいし | start, commencement, beginning | C |
+| 忘れ物 | わすれもの | lost article, something forgotten | picked marugoto |
+| 開始 | かいし | start, commencement, beginning | C marugoto |
+| 始め | はじめ | beginning, start | marugoto |
+| 始める | はじめる | to begin, to start | marugoto |
 | 帰宅 | きたく | returning home | B |
-| 出発 | しゅっぱつする | departure | A |
+| 帰って来る | かえってくる | to come back, to return | marugoto |
+| 帰国 | きこく | returning to one's country | marugoto |
+| 出発 | しゅっぱつする | departure | A marugoto |
 | 説明 | せつめい | explanation | A |
 | 明確 | めいかく | clear, definite | B |
 | 文明 | ぶんめい | civilization | B |
 | 声明 | せいめい | declaration, statement, proclamation | B |
-| 到着 | とうちゃく | arrival | A |
+| 到着 | とうちゃく | arrival | A marugoto |
 | 日記 | にっき | diary, journal | A |
 | 日中 | にっちゅう | daytime, broad daylight | A |
 | 日光 | にっこう | sunlight | B |
 | 日本 | にっぽん | Japan | B |
-| 荷物 | にもつ | luggage; baggage | A |
+| 先日 | せんじつ | the other day | marugoto |
+| 荷物 | にもつ | luggage; baggage | A marugoto |
 | 食物 | しょくもつ | food, foodstuff | B |
 | 書物 | しょもつ | books | B |
 | 作物 | さくもつ | produce (e.g., agricultural), crops | B |
-| 営業 | えいぎょう | business, trade, management | B |
+| 物流 | ぶつりゅう | logistics | marugoto |
+| 営業 | えいぎょう | business, trade, management | B marugoto |
 | 経営 | けいえい | management, administration | B |
+| 営業部 | えいぎょうぶ | sales department | marugoto |
 | 日課 | にっか | daily work, daily routine | C |
 | 課長 | かちょう | section manager | B |
 | 課程 | かてい | course, curriculum | B |
 | 課題 | かだい | subject, theme, task | B |
+| 海外事業課 | かいがいじぎょうか | overseas business section | marugoto |
+| 企画課 | きかくか | planning section | marugoto |
+| 総務課 | そうむか | general affairs section | marugoto |
 | 会議室 | かいぎしつ | conference room | B |
-| 会議 | かいぎ | business meeting; conference | B |
+| 会議 | かいぎ | business meeting; conference | B marugoto |
 | 議員 | ぎいん | member of the Diet, congress, or parliament | B |
 | 議会 | ぎかい | Diet, congress, parliament | B |
 | 議長 | ぎちょう | chairman | B |
-| 不思議 | ふしぎ | mystery, curiosity | B |
-| 機械 | きかい | machine, machinery | A |
+| 不思議 | ふしぎ | mystery, curiosity | B marugoto |
+| 機械 | きかい | machine, machinery | A marugoto |
 | 協議 | きょうぎ | conference, discussion, negotiation | C |
 | 協調 | きょうちょう | co-operation, conciliation, harmony | A |
 | 支給 | しきゅう | payment, allowance | A |
@@ -463,18 +522,21 @@
 | 支店 | してん | branch store (office) | B |
 | 支払 | しはらい | payment | B |
 | 支払う | しはらう | to pay | B |
-| 担当 | たんとう | (in) charge | B |
+| 支社 | ししゃ | branch office | marugoto |
+| 担当 | たんとう | (in) charge | B marugoto |
 | 天気予報 | てんきよほう | weather forecast | A |
 | 予報 | よほう | forecast, prediction | A |
-| 報告 | ほうこく | report, information | C |
+| 情報 | じょうほう | information | marugoto |
+| 広報 | こうほう | public relations | marugoto |
+| 報告 | ほうこく | report, information | C marugoto |
 | 警告 | けいこく | warning | B |
 | 広告 | こうこく | advertisement | B |
 | 申告 | しんこく | report, statement | B |
-| 募集 | ぼしゅう | recruitment, taking applications | picked |
-| 輸出 | ゆしゅつする | export | A |
-| 輸入 | ゆにゅう | import | B |
-| 連絡 | れんらく | communication, contact, connection | B |
-| 協力 | きょうりょく | cooperation, collaboration | A |
+| 募集 | ぼしゅう | recruitment, taking applications | picked marugoto |
+| 輸出 | ゆしゅつする | export | A marugoto |
+| 輸入 | ゆにゅう | import | B marugoto |
+| 連絡 | れんらく | communication, contact, connection | B marugoto |
+| 協力 | きょうりょく | cooperation, collaboration | A marugoto |
 | 強力 | きょうりょく | powerful, strong | B |
 | 最後 | さいご | last, end | A |
 | 最初 | さいしょ | beginning, first | A |
@@ -484,4 +546,5 @@
 | 最低 | さいてい | least, lowest, worst | B |
 | 最近 | さいきん | recently, nowadays, in recent years | C |
 | 近代 | きんだい | modern times | A |
-| 近所 | きんじょ | neighborhood | B |
+| 近所 | きんじょ | neighborhood | B marugoto |
+| 近く | ちかく | near, nearby | marugoto |
