@@ -72,7 +72,7 @@ kanji = [
     ["計", "ケイ*", "はか(る), はか(らう)", "measure, plan", "Say + Cross", "Set2"],
     ["参", "サン*", "まい(る)", "to visit, to participate", "Private + Big + Hair", "Set2"],
     ["加", "カ*", "くわ(える), くわ(わる)", "to add, to join", "Power + Mouth", "Set2"],
-    ["初", "ショ*", "はじ(め), はじ(めて), はつ, うい, そ(める)", "first", "Spirit + Sword", "Set2"],
+    ["初", "ショ*", "はじ(め), はじ(めて), はつ, うい, そ(める)", "first", "Outfit + Sword", "Set2"],
     ["級", "キュウ*", "-", "class, rank, grade", "Thread + Escalator", "Set2"],
     ["成", "セイ*, ジョウ", "な(る), な(す)", "to become, to accomplish", "Drunkard + Sword", "Set2"],
     ["績", "セキ*", "-", "to spin, feat, grades", "Thread + Blame", "Set2"],
